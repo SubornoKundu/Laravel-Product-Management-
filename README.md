@@ -37,9 +37,9 @@ php artisan key:generate
 
 ### 3. Configure Database in `.env`
 ```env
-DB_DATABASE=laravel_assignment
+DB_DATABASE=DatabaseName
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=password
 ```
 
 ### 4. Run Migrations & Seed
