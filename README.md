@@ -1,7 +1,7 @@
 # Laravel Product Management — Module 15 Assignment (Batch 12)
 
 ## 🎥 Project Video
-📺 **Video Link:** [Click here to watch](https://your-video-link-here)
+📺 **Video Link:** [Click here to watch](https://www.youtube.com/watch?v=mwgKoI7YsRU)
 > *(Replace this with your Google Drive or YouTube link before submission)*
 
 ---
